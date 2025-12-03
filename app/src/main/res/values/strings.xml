@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">MESACERTA</string>
+    <string name="search_restaurant">Buscar restaurante…</string>
+    <string name="reserve_table">Reservar Mesa</string>
+    <string name="my_reservations">Minhas Reservas</string>
+    <string name="edit_reservation">Editar Reserva</string>
+    <string name="confirm_reservation">Confirmar Reserva</string>
+    <string name="confirm_edit">Confirmar Edição</string>
+    <string name="cancel">Cancelar</string>
+    <string name="edit">Editar</string>
+    <string name="schedule_table">Agendar sua Mesa</string>
+    <string name="date">Data</string>
+    <string name="time">Hora</string>
+    <string name="people">Pessoas</string>
+    <string name="error_future_date_time">A reserva deve ser para data e hora futura.</string>
+    <string name="italian">Italiana</string>
+    <string name="steakhouse">Churrascaria</string>
+    <string name="most_popular">Mais Populares</string>
+    <string name="no_connection">Sem conexão</string>
+    <string name="last_sync">Última sincronização: %1$s</string>
+</resources>

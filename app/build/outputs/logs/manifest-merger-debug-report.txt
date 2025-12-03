@@ -1,0 +1,871 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:2:1-33:12
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/cc489fcff46bc8beeacc01b90f78bfef/transformed/leakcanary-android-2.14/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/45b530cb1cfa4e51d7aa28ddd4ef56d6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/7cb22d8ac522331ed5b0a43e9131451f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/c35a7f6fac02aead7e994fd9cad781f1/transformed/navigation-common-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/03989699bdce0ac9162bc513560f3770/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/49ae7b7c515720599f8cc8844200536f/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/95077d0632ae25ed5b99bd1a96d18fce/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/b83c1fecc08b08a7dc183fbce4f58034/transformed/navigation-compose-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/3d087282ec13904bf6cc1bb408b4a89a/transformed/hilt-work-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/924db224083b85dd43a2cbefcaca0775/transformed/hilt-android-2.51.1/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/cassiano/.gradle/caches/8.13/transforms/88c744c29f58f979dd3741cc1ed09f2c/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/0d767345ccc23ddc8900765795077c0a/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/ddba8b8d48066931b53c42eadde444fb/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/f859f5a92993f4dd8895bfaba704b328/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.paging:paging-compose-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/78c015f6bd2cdaf6c9fe5966a4a4660d/transformed/paging-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.paging:paging-common-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/5ab63b2c79ea6ca5edb7f2a6b8152eea/transformed/paging-common-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.paging:paging-runtime-ktx:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d8f9a3d63849115f78164cf12c49d04/transformed/paging-runtime-ktx-3.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.paging:paging-runtime:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/2a260699d5d531f3b02da52dc1eaa825/transformed/paging-runtime-3.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/cassiano/.gradle/caches/8.13/transforms/fdc345b98702bd70e7f98cc81120071b/transformed/recyclerview-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/15e1c4852e1aec671dbca890ced4f5a4/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/bc007c8ff2d869cee15b4b54711d5d58/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/5fa2a1029b1df9ab43949941a1cea68f/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/102fadc1dc42506246335cb5fb52ddb1/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cc095a30a0db7ac11619eeb4e122176d/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/71ea0ce7f8eede7c42eae1c74fa8bf4c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/2b73147697e748a119e4fb49d84b31ca/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/d9661e9a9ed5af912413ac70317e4ad2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/3439c276e8c32fa55f98800cb5634948/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/cassiano/.gradle/caches/8.13/transforms/92ac20fe43538f3faeb89a8799064999/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/df7574468fbb166bccb2b220ffe92476/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/02f8aefc35e0dfc90c9edb03dd8c1e52/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cd7aa82579ecd2b65fcfb7b60425533e/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/227230742c5187e64ebc8897af71d7f0/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b274cb9e4fea65c9f5693281f405d149/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/7b917131a28c1f2872c402285a109fd3/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/3b0076218df6de7c24bb31fe443f3bff/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/00eeafb92f03de81aa35f2511e61ab32/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/2bd09dac3bb0ea90aec05222cc6045b2/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/fccc8fe9cca775e1170bae33b5fbdbec/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/d0934d355b4514313222f0ba777c5918/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/dd5d5ce6c2cfe3e62025aee370b4012d/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/21d99f4951d3c6e981703b6d830d04bb/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/cassiano/.gradle/caches/8.13/transforms/3605b25d4dd6ccc7263f1c2c075d71f0/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/a1f0e2bdd2b4e1f9a3a3a81dd7692f25/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d0a074ee14f8b8ff45c9d2caa69e5569/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d25349f7fddfff27a957e27a5777f12e/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/5c79a98328d6b7795efdb9c4642f8965/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/092cb7964958c0cdae069b542c0e9205/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/59ac0d64dd6955a69b0b2f1527aab87e/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/62d94235fa2d6aaafcc86cc13c274daf/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/2ea739be1c83ac7dc9aabfc023bd292a/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/f29f0d6dfe483783347d2bb711ebcb24/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/9d9f1eea280f9aa3bf2eea0cc48a2505/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/61834f918cefac003e1071d716e6721a/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/50da92c3b6a1148db38dbfea8d16678e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/942504bfeefb4ea7706ae78acd78d2ef/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/bf6d87121a45776441c4705dca816c7c/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/77df7544e6a0985d237af5205cda2f2b/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/7ffed1ee64dffe147922c55228f42f24/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/43ca5d274748eb077eafd37f0de7513c/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/0448003834644bbdb1062d07d98de874/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/e802aeacc111dbd6d86666310bd2d19c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/cassiano/.gradle/caches/8.13/transforms/e0703d75aed4a408492adddbefdf6028/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/c1915ed795ab488e61a7893dae8612c3/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/1bd7c36883b7f4d3bf562679a3f0a970/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5b24d73bf00956d6ac5d62045dfe2baa/transformed/activity-ktx-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/08d4e61472a5c0a82f7c8fc176124d53/transformed/activity-1.11.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5adb091e985186fe1664f500b92136f9/transformed/activity-compose-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/629ea6341f85a0e7d4c07ea9a80fa122/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/2fb498a5dd46fd756cd7257740ae0a3f/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/5d280a5222a40a5b223c0b9a385a3ca7/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:17:1-105:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:2:1-15:12
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:2:1-15:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/46954037de8c90fa4e8d1382dd35a25a/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/f86eae8fa32e922e9be08b7a6f08067e/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/9a8ef46792580419ba40ff8ca2fe083e/transformed/leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/1b292569e743e516f253bfa90e151596/transformed/leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/f20b084069b77564a9b6ae33949e3f22/transformed/leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/4958f7224dd1a21722ca95c5f7beb3bd/transformed/plumber-android-core-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/cassiano/.gradle/caches/8.13/transforms/45fd0a38d89d69c800d785f8d7657685/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/91e8310226a0c28338d7e3437f3f28b1/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/460120ec55a85965c04c54d3bbc4153c/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/163a1c86931bdf4bf2e48ed0d030509a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/e17c444960370e947222c2ce3ac5c743/transformed/leakcanary-android-utils-2.14/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/cassiano/.gradle/caches/8.13/transforms/dd7153c27d807c9f0c9324152452b54f/transformed/curtains-1.2.4/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/c90abe751dc96451548d1818ee2ab2ab/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/a9d1d42d35afa8a2f3626429c636ac71/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/f4ac371527df53208ffda37ce3656627/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/cassiano/.gradle/caches/8.13/transforms/a07e42207c6d324d7a9599b5050c950f/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/93cda857cbadb6abc8f6becbe931c19d/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:6:5-79
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:6:22-76
+application
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:8:5-31:19
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:8:5-31:19
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:31:5-103:19
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:31:5-103:19
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:7:5-13:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/f4ac371527df53208ffda37ce3656627/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/f4ac371527df53208ffda37ce3656627/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:14:9-41
+	android:fullBackupContent
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:12:9-54
+	android:roundIcon
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:15:9-54
+	android:icon
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:18:9-44
+	android:networkSecurityConfig
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:16:9-69
+	android:dataExtractionRules
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:11:9-65
+	android:usesCleartextTraffic
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:19:9-45
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:9:9-45
+activity#com.example.app_n2.MainActivity
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:20:9-30:20
+	android:label
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:23:13-45
+	android:exported
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:22:13-36
+	android:theme
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:24:13-48
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:25:13-29:29
+action#android.intent.action.MAIN
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml:28:27-74
+uses-sdk
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/cc489fcff46bc8beeacc01b90f78bfef/transformed/leakcanary-android-2.14/AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/cc489fcff46bc8beeacc01b90f78bfef/transformed/leakcanary-android-2.14/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/45b530cb1cfa4e51d7aa28ddd4ef56d6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/45b530cb1cfa4e51d7aa28ddd4ef56d6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/7cb22d8ac522331ed5b0a43e9131451f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/7cb22d8ac522331ed5b0a43e9131451f/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/c35a7f6fac02aead7e994fd9cad781f1/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/c35a7f6fac02aead7e994fd9cad781f1/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/03989699bdce0ac9162bc513560f3770/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/03989699bdce0ac9162bc513560f3770/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/49ae7b7c515720599f8cc8844200536f/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/49ae7b7c515720599f8cc8844200536f/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/95077d0632ae25ed5b99bd1a96d18fce/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/95077d0632ae25ed5b99bd1a96d18fce/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/b83c1fecc08b08a7dc183fbce4f58034/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/cassiano/.gradle/caches/8.13/transforms/b83c1fecc08b08a7dc183fbce4f58034/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/3d087282ec13904bf6cc1bb408b4a89a/transformed/hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/3d087282ec13904bf6cc1bb408b4a89a/transformed/hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/924db224083b85dd43a2cbefcaca0775/transformed/hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/924db224083b85dd43a2cbefcaca0775/transformed/hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/cassiano/.gradle/caches/8.13/transforms/88c744c29f58f979dd3741cc1ed09f2c/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/cassiano/.gradle/caches/8.13/transforms/88c744c29f58f979dd3741cc1ed09f2c/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/0d767345ccc23ddc8900765795077c0a/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/0d767345ccc23ddc8900765795077c0a/transformed/work-runtime-ktx-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/ddba8b8d48066931b53c42eadde444fb/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/ddba8b8d48066931b53c42eadde444fb/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/f859f5a92993f4dd8895bfaba704b328/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/f859f5a92993f4dd8895bfaba704b328/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.paging:paging-compose-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/78c015f6bd2cdaf6c9fe5966a4a4660d/transformed/paging-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-compose-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/78c015f6bd2cdaf6c9fe5966a4a4660d/transformed/paging-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-common-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/5ab63b2c79ea6ca5edb7f2a6b8152eea/transformed/paging-common-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-common-android:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/5ab63b2c79ea6ca5edb7f2a6b8152eea/transformed/paging-common-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-runtime-ktx:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d8f9a3d63849115f78164cf12c49d04/transformed/paging-runtime-ktx-3.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-runtime-ktx:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d8f9a3d63849115f78164cf12c49d04/transformed/paging-runtime-ktx-3.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-runtime:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/2a260699d5d531f3b02da52dc1eaa825/transformed/paging-runtime-3.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-runtime:3.3.4] /Users/cassiano/.gradle/caches/8.13/transforms/2a260699d5d531f3b02da52dc1eaa825/transformed/paging-runtime-3.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/cassiano/.gradle/caches/8.13/transforms/fdc345b98702bd70e7f98cc81120071b/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/cassiano/.gradle/caches/8.13/transforms/fdc345b98702bd70e7f98cc81120071b/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/15e1c4852e1aec671dbca890ced4f5a4/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/15e1c4852e1aec671dbca890ced4f5a4/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/bc007c8ff2d869cee15b4b54711d5d58/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/bc007c8ff2d869cee15b4b54711d5d58/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/5fa2a1029b1df9ab43949941a1cea68f/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/5fa2a1029b1df9ab43949941a1cea68f/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/102fadc1dc42506246335cb5fb52ddb1/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/102fadc1dc42506246335cb5fb52ddb1/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cc095a30a0db7ac11619eeb4e122176d/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cc095a30a0db7ac11619eeb4e122176d/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/71ea0ce7f8eede7c42eae1c74fa8bf4c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/71ea0ce7f8eede7c42eae1c74fa8bf4c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/2b73147697e748a119e4fb49d84b31ca/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/2b73147697e748a119e4fb49d84b31ca/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/d9661e9a9ed5af912413ac70317e4ad2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/d9661e9a9ed5af912413ac70317e4ad2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/3439c276e8c32fa55f98800cb5634948/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/cassiano/.gradle/caches/8.13/transforms/3439c276e8c32fa55f98800cb5634948/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/cassiano/.gradle/caches/8.13/transforms/92ac20fe43538f3faeb89a8799064999/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/cassiano/.gradle/caches/8.13/transforms/92ac20fe43538f3faeb89a8799064999/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/df7574468fbb166bccb2b220ffe92476/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/df7574468fbb166bccb2b220ffe92476/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/02f8aefc35e0dfc90c9edb03dd8c1e52/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/02f8aefc35e0dfc90c9edb03dd8c1e52/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cd7aa82579ecd2b65fcfb7b60425533e/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/cd7aa82579ecd2b65fcfb7b60425533e/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/227230742c5187e64ebc8897af71d7f0/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/227230742c5187e64ebc8897af71d7f0/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b274cb9e4fea65c9f5693281f405d149/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b274cb9e4fea65c9f5693281f405d149/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/7b917131a28c1f2872c402285a109fd3/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/7b917131a28c1f2872c402285a109fd3/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/3b0076218df6de7c24bb31fe443f3bff/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/3b0076218df6de7c24bb31fe443f3bff/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/00eeafb92f03de81aa35f2511e61ab32/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/00eeafb92f03de81aa35f2511e61ab32/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/2bd09dac3bb0ea90aec05222cc6045b2/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/2bd09dac3bb0ea90aec05222cc6045b2/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/fccc8fe9cca775e1170bae33b5fbdbec/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/fccc8fe9cca775e1170bae33b5fbdbec/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/d0934d355b4514313222f0ba777c5918/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/d0934d355b4514313222f0ba777c5918/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/dd5d5ce6c2cfe3e62025aee370b4012d/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/dd5d5ce6c2cfe3e62025aee370b4012d/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/21d99f4951d3c6e981703b6d830d04bb/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/21d99f4951d3c6e981703b6d830d04bb/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/cassiano/.gradle/caches/8.13/transforms/3605b25d4dd6ccc7263f1c2c075d71f0/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/cassiano/.gradle/caches/8.13/transforms/3605b25d4dd6ccc7263f1c2c075d71f0/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/a1f0e2bdd2b4e1f9a3a3a81dd7692f25/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/a1f0e2bdd2b4e1f9a3a3a81dd7692f25/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d0a074ee14f8b8ff45c9d2caa69e5569/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d0a074ee14f8b8ff45c9d2caa69e5569/transformed/savedstate-ktx-1.3.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d25349f7fddfff27a957e27a5777f12e/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/d25349f7fddfff27a957e27a5777f12e/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/5c79a98328d6b7795efdb9c4642f8965/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] /Users/cassiano/.gradle/caches/8.13/transforms/5c79a98328d6b7795efdb9c4642f8965/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/092cb7964958c0cdae069b542c0e9205/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/092cb7964958c0cdae069b542c0e9205/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/59ac0d64dd6955a69b0b2f1527aab87e/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/59ac0d64dd6955a69b0b2f1527aab87e/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/62d94235fa2d6aaafcc86cc13c274daf/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/62d94235fa2d6aaafcc86cc13c274daf/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/2ea739be1c83ac7dc9aabfc023bd292a/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/2ea739be1c83ac7dc9aabfc023bd292a/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/f29f0d6dfe483783347d2bb711ebcb24/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/f29f0d6dfe483783347d2bb711ebcb24/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/9d9f1eea280f9aa3bf2eea0cc48a2505/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/9d9f1eea280f9aa3bf2eea0cc48a2505/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/61834f918cefac003e1071d716e6721a/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/61834f918cefac003e1071d716e6721a/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/50da92c3b6a1148db38dbfea8d16678e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/50da92c3b6a1148db38dbfea8d16678e/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/942504bfeefb4ea7706ae78acd78d2ef/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/942504bfeefb4ea7706ae78acd78d2ef/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/bf6d87121a45776441c4705dca816c7c/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/bf6d87121a45776441c4705dca816c7c/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/77df7544e6a0985d237af5205cda2f2b/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/77df7544e6a0985d237af5205cda2f2b/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/7ffed1ee64dffe147922c55228f42f24/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/7ffed1ee64dffe147922c55228f42f24/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/43ca5d274748eb077eafd37f0de7513c/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/43ca5d274748eb077eafd37f0de7513c/transformed/lifecycle-livedata-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/0448003834644bbdb1062d07d98de874/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/0448003834644bbdb1062d07d98de874/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/e802aeacc111dbd6d86666310bd2d19c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/e802aeacc111dbd6d86666310bd2d19c/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/cassiano/.gradle/caches/8.13/transforms/e0703d75aed4a408492adddbefdf6028/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/cassiano/.gradle/caches/8.13/transforms/e0703d75aed4a408492adddbefdf6028/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/c1915ed795ab488e61a7893dae8612c3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] /Users/cassiano/.gradle/caches/8.13/transforms/c1915ed795ab488e61a7893dae8612c3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/1bd7c36883b7f4d3bf562679a3f0a970/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/1bd7c36883b7f4d3bf562679a3f0a970/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5b24d73bf00956d6ac5d62045dfe2baa/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5b24d73bf00956d6ac5d62045dfe2baa/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/08d4e61472a5c0a82f7c8fc176124d53/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/08d4e61472a5c0a82f7c8fc176124d53/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5adb091e985186fe1664f500b92136f9/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/cassiano/.gradle/caches/8.13/transforms/5adb091e985186fe1664f500b92136f9/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/629ea6341f85a0e7d4c07ea9a80fa122/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/629ea6341f85a0e7d4c07ea9a80fa122/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/2fb498a5dd46fd756cd7257740ae0a3f/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/2fb498a5dd46fd756cd7257740ae0a3f/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/5d280a5222a40a5b223c0b9a385a3ca7/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/5d280a5222a40a5b223c0b9a385a3ca7/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:20:5-22:41
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/46954037de8c90fa4e8d1382dd35a25a/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/46954037de8c90fa4e8d1382dd35a25a/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/f86eae8fa32e922e9be08b7a6f08067e/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/f86eae8fa32e922e9be08b7a6f08067e/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/9a8ef46792580419ba40ff8ca2fe083e/transformed/leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-androidx:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/9a8ef46792580419ba40ff8ca2fe083e/transformed/leakcanary-object-watcher-android-androidx-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/1b292569e743e516f253bfa90e151596/transformed/leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-support-fragments:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/1b292569e743e516f253bfa90e151596/transformed/leakcanary-object-watcher-android-support-fragments-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/f20b084069b77564a9b6ae33949e3f22/transformed/leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-object-watcher-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/f20b084069b77564a9b6ae33949e3f22/transformed/leakcanary-object-watcher-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/4958f7224dd1a21722ca95c5f7beb3bd/transformed/plumber-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:plumber-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/4958f7224dd1a21722ca95c5f7beb3bd/transformed/plumber-android-core-2.14/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/cassiano/.gradle/caches/8.13/transforms/45fd0a38d89d69c800d785f8d7657685/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/cassiano/.gradle/caches/8.13/transforms/45fd0a38d89d69c800d785f8d7657685/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/91e8310226a0c28338d7e3437f3f28b1/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/91e8310226a0c28338d7e3437f3f28b1/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/460120ec55a85965c04c54d3bbc4153c/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/460120ec55a85965c04c54d3bbc4153c/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/163a1c86931bdf4bf2e48ed0d030509a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/163a1c86931bdf4bf2e48ed0d030509a/transformed/tracing-ktx-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/e17c444960370e947222c2ce3ac5c743/transformed/leakcanary-android-utils-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.leakcanary:leakcanary-android-utils:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/e17c444960370e947222c2ce3ac5c743/transformed/leakcanary-android-utils-2.14/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/cassiano/.gradle/caches/8.13/transforms/dd7153c27d807c9f0c9324152452b54f/transformed/curtains-1.2.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.squareup.curtains:curtains:1.2.4] /Users/cassiano/.gradle/caches/8.13/transforms/dd7153c27d807c9f0c9324152452b54f/transformed/curtains-1.2.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/c90abe751dc96451548d1818ee2ab2ab/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/cassiano/.gradle/caches/8.13/transforms/c90abe751dc96451548d1818ee2ab2ab/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/a9d1d42d35afa8a2f3626429c636ac71/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/cassiano/.gradle/caches/8.13/transforms/a9d1d42d35afa8a2f3626429c636ac71/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/f4ac371527df53208ffda37ce3656627/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/f4ac371527df53208ffda37ce3656627/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/cassiano/.gradle/caches/8.13/transforms/a07e42207c6d324d7a9599b5050c950f/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/cassiano/.gradle/caches/8.13/transforms/a07e42207c6d324d7a9599b5050c950f/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/93cda857cbadb6abc8f6becbe931c19d/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /Users/cassiano/.gradle/caches/8.13/transforms/93cda857cbadb6abc8f6becbe931c19d/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/cassiano/Downloads/app_res-main/app_n2/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/cassiano/.gradle/caches/8.13/transforms/a336411c957c1bcedc0700086ba791f8/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.10.0] /Users/cassiano/.gradle/caches/8.13/transforms/320cbe47d2fef08074470b4b0ca49260/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:25-85
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/b64e5ddc36885a83b91aa7956af650ed/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.0] /Users/cassiano/.gradle/caches/8.13/transforms/867f815811baa1a70ce4f02791eaafa3/transformed/ui-test-manifest-1.9.0/AndroidManifest.xml:24:13-63
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/b1868be47a9214709ebe491879edf29c/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.example.app_n2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.app_n2.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/cassiano/.gradle/caches/8.13/transforms/5cd54f114f3b796f9b13ee8c381455b0/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/cassiano/.gradle/caches/8.13/transforms/3d7ebc2534f62149b90b14aadac4b109/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/cassiano/.gradle/caches/8.13/transforms/d6f22fcd53b6dd721dbf1c309f8f3566/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:25:5-80
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:25:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:26:5-81
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:26:22-78
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:29:5-77
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:29:22-74
+provider#leakcanary.internal.LeakCanaryFileProvider
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:32:9-40:20
+	android:grantUriPermissions
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:36:13-47
+	android:authorities
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:34:13-88
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:35:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:33:13-70
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:37:13-39:66
+	android:resource
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:39:17-63
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:38:17-67
+activity#leakcanary.internal.activity.LeakActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:42:9-73:20
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:46:13-71
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:44:13-36
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:45:13-52
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:48:13-63
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:47:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:43:13-69
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:*+data:mimeType:*/*+data:pathPattern:.*\\..*\\..*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\..*\\.hprof+data:pathPattern:.*\\..*\\.hprof+data:pathPattern:.*\\.hprof+data:scheme:content+data:scheme:file
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:49:13-72:29
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:49:28-81
+action#android.intent.action.VIEW
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:50:17-69
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:50:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:52:17-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:52:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:53:17-78
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:53:27-75
+data
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:17-47
+	android:scheme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:55:23-44
+activity-alias#leakcanary.internal.activity.LeakLauncherActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:75:9-92:26
+	android:enabled
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:78:13-66
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:81:13-71
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:79:13-36
+	android:targetActivity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:82:13-79
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:80:13-52
+	android:banner
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:77:13-59
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:84:13-63
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:83:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:76:13-77
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:85:13-91:29
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:90:17-86
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:90:27-83
+activity#leakcanary.internal.RequestPermissionActivity
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:94:9-100:68
+	android:label
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:98:13-82
+	android:excludeFromRecents
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:96:13-46
+	android:icon
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:97:13-52
+	android:theme
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:100:13-65
+	android:taskAffinity
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:99:13-76
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:95:13-73
+receiver#leakcanary.internal.NotificationReceiver
+ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:102:9-77
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-android-core:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/6380f10f6180ffc98e685956b1cf09ff/transformed/leakcanary-android-core-2.14/AndroidManifest.xml:102:19-74
+provider#leakcanary.internal.MainProcessAppWatcherInstaller
+ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:8:9-12:40
+	android:enabled
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:11:13-69
+	android:authorities
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:10:13-72
+	android:exported
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/d0fa4c3c3996677dde81ce0ab5759977/transformed/leakcanary-object-watcher-android-2.14/AndroidManifest.xml:9:13-78
+provider#leakcanary.internal.PlumberInstaller
+ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:8:9-12:40
+	android:enabled
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:11:13-69
+	android:authorities
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:10:13-69
+	android:exported
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [com.squareup.leakcanary:plumber-android:2.14] /Users/cassiano/.gradle/caches/8.13/transforms/493d3093817319804381086bf878f8d5/transformed/plumber-android-2.14/AndroidManifest.xml:9:13-64
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/cassiano/.gradle/caches/8.13/transforms/01f3a3f68e8e6a4b492dea98988cde44/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

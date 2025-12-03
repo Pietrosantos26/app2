@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">MESACERTA</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm_edit">Confirmar Edição</string>
+    <string name="confirm_reservation">Confirmar Reserva</string>
+    <string name="date">Data</string>
+    <string name="edit">Editar</string>
+    <string name="edit_reservation">Editar Reserva</string>
+    <string name="error_future_date_time">A reserva deve ser para data e hora futura.</string>
+    <string name="italian">Italiana</string>
+    <string name="last_sync">Última sincronização: %1$s</string>
+    <string name="most_popular">Mais Populares</string>
+    <string name="my_reservations">Minhas Reservas</string>
+    <string name="no_connection">Sem conexão</string>
+    <string name="people">Pessoas</string>
+    <string name="reserve_table">Reservar Mesa</string>
+    <string name="schedule_table">Agendar sua Mesa</string>
+    <string name="search_restaurant">Buscar restaurante…</string>
+    <string name="steakhouse">Churrascaria</string>
+    <string name="time">Hora</string>
+    <style name="Theme.App_n2" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

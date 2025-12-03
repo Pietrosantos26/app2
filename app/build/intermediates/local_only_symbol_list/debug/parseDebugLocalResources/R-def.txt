@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string cancel
+string confirm_edit
+string confirm_reservation
+string date
+string edit
+string edit_reservation
+string error_future_date_time
+string italian
+string last_sync
+string most_popular
+string my_reservations
+string no_connection
+string people
+string reserve_table
+string schedule_table
+string search_restaurant
+string steakhouse
+string time
+style Theme.App_n2
+xml backup_rules
+xml data_extraction_rules
+xml network_security_config
